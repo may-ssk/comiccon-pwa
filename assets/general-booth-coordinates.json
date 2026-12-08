@@ -1,0 +1,818 @@
+{
+  "E-01": {
+    "x": 1997.8,
+    "y": 544.3,
+    "confidence": 86.7,
+    "source": "official venue map label OCR; approximate label center"
+  },
+  "E-02": {
+    "x": 2102.8,
+    "y": 763.5,
+    "confidence": 91.9,
+    "source": "official venue map label OCR; approximate label center"
+  },
+  "E-03": {
+    "x": 2113.7,
+    "y": 795.3,
+    "confidence": 91.3,
+    "source": "official venue map label OCR; approximate label center"
+  },
+  "E-04": {
+    "x": 2061.8,
+    "y": 779.0,
+    "confidence": 91.5,
+    "source": "official venue map label OCR; approximate label center"
+  },
+  "E-07": {
+    "x": 2000.5,
+    "y": 779.0,
+    "confidence": 92.5,
+    "source": "official venue map label OCR; approximate label center"
+  },
+  "E-08": {
+    "x": 2063.7,
+    "y": 857.5,
+    "confidence": 92.9,
+    "source": "official venue map label OCR; approximate label center"
+  },
+  "E-10": {
+    "x": 2065.7,
+    "y": 920.8,
+    "confidence": 93.1,
+    "source": "official venue map label OCR; approximate label center"
+  },
+  "E-12": {
+    "x": 2011.2,
+    "y": 916.7,
+    "confidence": 92.4,
+    "source": "official venue map label OCR; approximate label center"
+  },
+  "E-13": {
+    "x": 2024.0,
+    "y": 940.2,
+    "confidence": 93.2,
+    "source": "official venue map label OCR; approximate label center"
+  },
+  "E-14": {
+    "x": 1990.8,
+    "y": 951.3,
+    "confidence": 92.4,
+    "source": "official venue map label OCR; approximate label center"
+  },
+  "E-15": {
+    "x": 1957.0,
+    "y": 931.3,
+    "confidence": 89.4,
+    "source": "official venue map label OCR; approximate label center"
+  },
+  "E-16": {
+    "x": 1910.7,
+    "y": 940.3,
+    "confidence": 92.5,
+    "source": "official venue map label OCR; approximate label center"
+  },
+  "E-17": {
+    "x": 2086.5,
+    "y": 958.0,
+    "confidence": 76.3,
+    "source": "official venue map label OCR; approximate label center"
+  },
+  "E-18": {
+    "x": 2046.7,
+    "y": 958.2,
+    "confidence": 76.3,
+    "source": "official venue map label OCR; approximate label center"
+  },
+  "E-19": {
+    "x": 1978.7,
+    "y": 984.2,
+    "confidence": 92.6,
+    "source": "official venue map label OCR; approximate label center"
+  },
+  "E-20": {
+    "x": 1910.8,
+    "y": 1032.0,
+    "confidence": 92.3,
+    "source": "official venue map label OCR; approximate label center"
+  },
+  "E-21": {
+    "x": 1909.5,
+    "y": 1095.3,
+    "confidence": 89.7,
+    "source": "official venue map label OCR; approximate label center"
+  },
+  "E-22": {
+    "x": 1972.5,
+    "y": 1038.8,
+    "confidence": 92.7,
+    "source": "official venue map label OCR; approximate label center"
+  },
+  "E-24": {
+    "x": 1825.0,
+    "y": 677.5,
+    "confidence": 92.7,
+    "source": "official venue map label OCR; approximate label center"
+  },
+  "E-25": {
+    "x": 1698.2,
+    "y": 879.7,
+    "confidence": 93.2,
+    "source": "official venue map label OCR; approximate label center"
+  },
+  "E-26": {
+    "x": 1821.0,
+    "y": 769.3,
+    "confidence": 93.2,
+    "source": "official venue map label OCR; approximate label center"
+  },
+  "E-27": {
+    "x": 1717.2,
+    "y": 549.7,
+    "confidence": 92.5,
+    "source": "official venue map label OCR; approximate label center"
+  },
+  "E-28": {
+    "x": 1764.8,
+    "y": 656.2,
+    "confidence": 93.0,
+    "source": "official venue map label OCR; approximate label center"
+  },
+  "E-29": {
+    "x": 1714.0,
+    "y": 659.7,
+    "confidence": 93.1,
+    "source": "official venue map label OCR; approximate label center"
+  },
+  "E-30": {
+    "x": 1713.8,
+    "y": 692.7,
+    "confidence": 92.8,
+    "source": "official venue map label OCR; approximate label center"
+  },
+  "E-31": {
+    "x": 1731.2,
+    "y": 758.8,
+    "confidence": 92.5,
+    "source": "official venue map label OCR; approximate label center"
+  },
+  "E-32": {
+    "x": 1643.3,
+    "y": 549.7,
+    "confidence": 93.2,
+    "source": "official venue map label OCR; approximate label center"
+  },
+  "E-33": {
+    "x": 1649.3,
+    "y": 613.7,
+    "confidence": 92.5,
+    "source": "official venue map label OCR; approximate label center"
+  },
+  "E-34": {
+    "x": 1642.2,
+    "y": 677.7,
+    "confidence": 92.7,
+    "source": "official venue map label OCR; approximate label center"
+  },
+  "E-35": {
+    "x": 1649.0,
+    "y": 770.2,
+    "confidence": 93.2,
+    "source": "official venue map label OCR; approximate label center"
+  },
+  "E-36": {
+    "x": 1844.7,
+    "y": 886.3,
+    "confidence": 92.1,
+    "source": "official venue map label OCR; approximate label center"
+  },
+  "E-37": {
+    "x": 1831.3,
+    "y": 984.0,
+    "confidence": 91.3,
+    "source": "official venue map label OCR; approximate label center"
+  },
+  "E-38": {
+    "x": 1812.7,
+    "y": 1075.2,
+    "confidence": 93.1,
+    "source": "official venue map label OCR; approximate label center"
+  },
+  "E-39": {
+    "x": 1762.5,
+    "y": 867.3,
+    "confidence": 92.5,
+    "source": "official venue map label OCR; approximate label center"
+  },
+  "E-40": {
+    "x": 1797.5,
+    "y": 912.7,
+    "confidence": 92.9,
+    "source": "official venue map label OCR; approximate label center"
+  },
+  "E-41": {
+    "x": 1749.7,
+    "y": 915.0,
+    "confidence": 92.9,
+    "source": "official venue map label OCR; approximate label center"
+  },
+  "E-42": {
+    "x": 1791.7,
+    "y": 943.7,
+    "confidence": 70.8,
+    "source": "official venue map label OCR; approximate label center"
+  },
+  "E-43": {
+    "x": 1750.7,
+    "y": 943.7,
+    "confidence": 61.1,
+    "source": "official venue map label OCR; approximate label center"
+  },
+  "E-44": {
+    "x": 1777.0,
+    "y": 984.0,
+    "confidence": 92.4,
+    "source": "official venue map label OCR; approximate label center"
+  },
+  "E-45": {
+    "x": 1682.8,
+    "y": 848.8,
+    "confidence": 92.7,
+    "source": "official venue map label OCR; approximate label center"
+  },
+  "E-46": {
+    "x": 1636.2,
+    "y": 866.7,
+    "confidence": 92.8,
+    "source": "official venue map label OCR; approximate label center"
+  },
+  "E-47": {
+    "x": 1669.7,
+    "y": 1092.5,
+    "confidence": 92.8,
+    "source": "official venue map label OCR; approximate label center"
+  },
+  "E-49": {
+    "x": 1570.7,
+    "y": 620.3,
+    "confidence": 92.5,
+    "source": "official venue map label OCR; approximate label center"
+  },
+  "E-50": {
+    "x": 1549.7,
+    "y": 682.8,
+    "confidence": 89.4,
+    "source": "official venue map label OCR; approximate label center"
+  },
+  "E-52": {
+    "x": 1574.0,
+    "y": 762.3,
+    "confidence": 93.1,
+    "source": "official venue map label OCR; approximate label center"
+  },
+  "E-53": {
+    "x": 1532.8,
+    "y": 543.3,
+    "confidence": 90.2,
+    "source": "official venue map label OCR; approximate label center"
+  },
+  "E-54": {
+    "x": 1533.0,
+    "y": 571.7,
+    "confidence": 92.2,
+    "source": "official venue map label OCR; approximate label center"
+  },
+  "E-55": {
+    "x": 1512.0,
+    "y": 525.3,
+    "confidence": 92.1,
+    "source": "official venue map label OCR; approximate label center"
+  },
+  "E-56": {
+    "x": 1522.5,
+    "y": 590.3,
+    "confidence": 56.3,
+    "source": "official venue map label OCR; approximate label center"
+  },
+  "E-57": {
+    "x": 1477.7,
+    "y": 525.3,
+    "confidence": 92.1,
+    "source": "official venue map label OCR; approximate label center"
+  },
+  "E-58": {
+    "x": 1487.0,
+    "y": 590.3,
+    "confidence": 92.9,
+    "source": "official venue map label OCR; approximate label center"
+  },
+  "E-59": {
+    "x": 1509.3,
+    "y": 620.3,
+    "confidence": 70.3,
+    "source": "official venue map label OCR; approximate label center"
+  },
+  "E-61": {
+    "x": 1495.3,
+    "y": 747.0,
+    "confidence": 92.9,
+    "source": "official venue map label OCR; approximate label center"
+  },
+  "E-63": {
+    "x": 1461.7,
+    "y": 574.2,
+    "confidence": 92.9,
+    "source": "official venue map label OCR; approximate label center"
+  },
+  "E-64": {
+    "x": 1426.3,
+    "y": 574.2,
+    "confidence": 92.8,
+    "source": "official venue map label OCR; approximate label center"
+  },
+  "E-65": {
+    "x": 1467.0,
+    "y": 622.3,
+    "confidence": 89.7,
+    "source": "official venue map label OCR; approximate label center"
+  },
+  "E-66": {
+    "x": 1450.5,
+    "y": 590.0,
+    "confidence": 93.1,
+    "source": "official venue map label OCR; approximate label center"
+  },
+  "E-67": {
+    "x": 1450.5,
+    "y": 650.8,
+    "confidence": 92.8,
+    "source": "official venue map label OCR; approximate label center"
+  },
+  "E-68": {
+    "x": 1414.8,
+    "y": 605.2,
+    "confidence": 92.6,
+    "source": "official venue map label OCR; approximate label center"
+  },
+  "E-69": {
+    "x": 1414.7,
+    "y": 637.5,
+    "confidence": 92.9,
+    "source": "official venue map label OCR; approximate label center"
+  },
+  "E-70": {
+    "x": 1434.7,
+    "y": 684.3,
+    "confidence": 61.9,
+    "source": "official venue map label OCR; approximate label center"
+  },
+  "E-71": {
+    "x": 1451.8,
+    "y": 728.3,
+    "confidence": 91.4,
+    "source": "official venue map label OCR; approximate label center"
+  },
+  "E-72": {
+    "x": 1415.2,
+    "y": 728.3,
+    "confidence": 91.4,
+    "source": "official venue map label OCR; approximate label center"
+  },
+  "E-73": {
+    "x": 1445.3,
+    "y": 764.5,
+    "confidence": 92.2,
+    "source": "official venue map label OCR; approximate label center"
+  },
+  "E-74": {
+    "x": 1360.3,
+    "y": 511.7,
+    "confidence": 92.7,
+    "source": "official venue map label OCR; approximate label center"
+  },
+  "E-75": {
+    "x": 1366.0,
+    "y": 581.2,
+    "confidence": 87.6,
+    "source": "official venue map label OCR; approximate label center"
+  },
+  "E-76": {
+    "x": 1377.2,
+    "y": 626.7,
+    "confidence": 91.5,
+    "source": "official venue map label OCR; approximate label center"
+  },
+  "E-77": {
+    "x": 1377.0,
+    "y": 664.7,
+    "confidence": 92.8,
+    "source": "official venue map label OCR; approximate label center"
+  },
+  "E-78": {
+    "x": 1345.3,
+    "y": 644.8,
+    "confidence": 92.7,
+    "source": "official venue map label OCR; approximate label center"
+  },
+  "E-79": {
+    "x": 1352.3,
+    "y": 692.7,
+    "confidence": 93.1,
+    "source": "official venue map label OCR; approximate label center"
+  },
+  "E-80": {
+    "x": 1563.2,
+    "y": 732.7,
+    "confidence": 91.8,
+    "source": "official venue map label OCR; approximate label center"
+  },
+  "E-81": {
+    "x": 1358.0,
+    "y": 746.7,
+    "confidence": 88.4,
+    "source": "official venue map label OCR; approximate label center"
+  },
+  "E-85": {
+    "x": 2128.8,
+    "y": 983.3,
+    "confidence": 93.1,
+    "source": "official venue map label OCR; approximate label center"
+  },
+  "E-86": {
+    "x": 1790.2,
+    "y": 695.3,
+    "confidence": 92.7,
+    "source": "official venue map label OCR; approximate label center"
+  },
+  "T-00": {
+    "x": 1873,
+    "y": 323.5,
+    "confidence": 100,
+    "source": "official-map-label"
+  },
+  "T-01": {
+    "x": 1833,
+    "y": 323.5,
+    "confidence": 100,
+    "source": "official-map-label"
+  },
+  "T-02": {
+    "x": 1792.5,
+    "y": 323.5,
+    "confidence": 100,
+    "source": "official-map-label"
+  },
+  "T-03": {
+    "x": 1752,
+    "y": 323.5,
+    "confidence": 100,
+    "source": "official-map-label"
+  },
+  "T-04": {
+    "x": 1712,
+    "y": 323.5,
+    "confidence": 100,
+    "source": "official-map-label"
+  },
+  "T-05": {
+    "x": 1674,
+    "y": 323.5,
+    "confidence": 100,
+    "source": "official-map-label"
+  },
+  "T-06": {
+    "x": 1633,
+    "y": 323.5,
+    "confidence": 100,
+    "source": "official-map-label"
+  },
+  "T-07": {
+    "x": 1593,
+    "y": 323.5,
+    "confidence": 100,
+    "source": "official-map-label"
+  },
+  "T-08": {
+    "x": 1552.5,
+    "y": 323.5,
+    "confidence": 100,
+    "source": "official-map-label"
+  },
+  "T-09": {
+    "x": 1512,
+    "y": 323.5,
+    "confidence": 100,
+    "source": "official-map-label"
+  },
+  "T-10": {
+    "x": 1473,
+    "y": 323.5,
+    "confidence": 100,
+    "source": "official-map-label"
+  },
+  "T-11": {
+    "x": 1433.5,
+    "y": 323.5,
+    "confidence": 100,
+    "source": "official-map-label"
+  },
+  "T-12": {
+    "x": 1393,
+    "y": 323.5,
+    "confidence": 100,
+    "source": "official-map-label"
+  },
+  "T-13": {
+    "x": 1295,
+    "y": 323.5,
+    "confidence": 100,
+    "source": "official-map-label"
+  },
+  "T-14": {
+    "x": 1255.5,
+    "y": 323.5,
+    "confidence": 100,
+    "source": "official-map-label"
+  },
+  "T-15": {
+    "x": 1216,
+    "y": 323.5,
+    "confidence": 100,
+    "source": "official-map-label"
+  },
+  "T-16": {
+    "x": 1176,
+    "y": 323.5,
+    "confidence": 100,
+    "source": "official-map-label"
+  },
+  "T-17": {
+    "x": 1136,
+    "y": 323.5,
+    "confidence": 100,
+    "source": "official-map-label"
+  },
+  "T-18": {
+    "x": 1096,
+    "y": 323.5,
+    "confidence": 100,
+    "source": "official-map-label"
+  },
+  "T-19": {
+    "x": 1056.5,
+    "y": 323.5,
+    "confidence": 100,
+    "source": "official-map-label"
+  },
+  "T-20": {
+    "x": 1017,
+    "y": 323.5,
+    "confidence": 100,
+    "source": "official-map-label"
+  },
+  "T-21": {
+    "x": 977,
+    "y": 323.5,
+    "confidence": 100,
+    "source": "official-map-label"
+  },
+  "T-22": {
+    "x": 937,
+    "y": 323.5,
+    "confidence": 100,
+    "source": "official-map-label"
+  },
+  "T-23": {
+    "x": 897,
+    "y": 323.5,
+    "confidence": 100,
+    "source": "official-map-label"
+  },
+  "T-24": {
+    "x": 857.5,
+    "y": 323.5,
+    "confidence": 100,
+    "source": "official-map-label"
+  },
+  "T-25": {
+    "x": 818,
+    "y": 323.5,
+    "confidence": 100,
+    "source": "official-map-label"
+  },
+  "T-26": {
+    "x": 778,
+    "y": 323.5,
+    "confidence": 100,
+    "source": "official-map-label"
+  },
+  "T-27": {
+    "x": 778,
+    "y": 323.5,
+    "confidence": 100,
+    "source": "official-map-label"
+  },
+  "P-01": {
+    "x": 1120,
+    "y": 660,
+    "confidence": 75,
+    "source": "user-supplied-app-screenshot; approximate position in Player Jungle"
+  },
+  "P-02": {
+    "x": 1110,
+    "y": 745,
+    "confidence": 75,
+    "source": "user-supplied-app-screenshot; approximate position in Player Jungle"
+  },
+  "P-03": {
+    "x": 1120,
+    "y": 825,
+    "confidence": 75,
+    "source": "user-supplied-app-screenshot; approximate position in Player Jungle"
+  },
+  "P-04": {
+    "x": 1025,
+    "y": 660,
+    "confidence": 75,
+    "source": "user-supplied-app-screenshot; approximate position in Player Jungle"
+  },
+  "P-05": {
+    "x": 1020,
+    "y": 750,
+    "confidence": 75,
+    "source": "user-supplied-app-screenshot; approximate position in Player Jungle"
+  },
+  "P-06": {
+    "x": 1070,
+    "y": 825,
+    "confidence": 75,
+    "source": "user-supplied-app-screenshot; approximate position in Player Jungle"
+  },
+  "P-07": {
+    "x": 1010,
+    "y": 825,
+    "confidence": 75,
+    "source": "user-supplied-app-screenshot; approximate position in Player Jungle"
+  },
+  "P-08": {
+    "x": 945,
+    "y": 825,
+    "confidence": 75,
+    "source": "user-supplied-app-screenshot; approximate position in Player Jungle"
+  },
+  "P-09": {
+    "x": 910,
+    "y": 660,
+    "confidence": 75,
+    "source": "user-supplied-app-screenshot; approximate position in Player Jungle"
+  },
+  "P-10": {
+    "x": 910,
+    "y": 710,
+    "confidence": 75,
+    "source": "user-supplied-app-screenshot; approximate position in Player Jungle"
+  },
+  "P-11": {
+    "x": 910,
+    "y": 745,
+    "confidence": 75,
+    "source": "user-supplied-app-screenshot; approximate position in Player Jungle"
+  },
+  "P-12": {
+    "x": 910,
+    "y": 825,
+    "confidence": 75,
+    "source": "user-supplied-app-screenshot; approximate position in Player Jungle"
+  },
+  "R-22": {
+    "x": 1166.2,
+    "y": 633.4,
+    "confidence": 60,
+    "source": "user-supplied venue-map screenshot; approximate position"
+  },
+  "R-18": {
+    "x": 1166.2,
+    "y": 645.6,
+    "confidence": 60,
+    "source": "user-supplied venue-map screenshot; approximate position"
+  },
+  "R-17": {
+    "x": 1166.2,
+    "y": 658.1,
+    "confidence": 60,
+    "source": "user-supplied venue-map screenshot; approximate position"
+  },
+  "R-16": {
+    "x": 1166.2,
+    "y": 670.7,
+    "confidence": 60,
+    "source": "user-supplied venue-map screenshot; approximate position"
+  },
+  "R-11": {
+    "x": 1166.2,
+    "y": 708.0,
+    "confidence": 60,
+    "source": "user-supplied venue-map screenshot; approximate position"
+  },
+  "R-10": {
+    "x": 1166.2,
+    "y": 720.1,
+    "confidence": 60,
+    "source": "user-supplied venue-map screenshot; approximate position"
+  },
+  "R-09": {
+    "x": 1166.2,
+    "y": 732.7,
+    "confidence": 60,
+    "source": "user-supplied venue-map screenshot; approximate position"
+  },
+  "R-08": {
+    "x": 1166.2,
+    "y": 745.3,
+    "confidence": 60,
+    "source": "user-supplied venue-map screenshot; approximate position"
+  },
+  "R-05": {
+    "x": 1166.2,
+    "y": 768.6,
+    "confidence": 60,
+    "source": "user-supplied venue-map screenshot; approximate position"
+  },
+  "R-04": {
+    "x": 1166.2,
+    "y": 780.7,
+    "confidence": 60,
+    "source": "user-supplied venue-map screenshot; approximate position"
+  },
+  "R-03": {
+    "x": 1166.2,
+    "y": 793.3,
+    "confidence": 60,
+    "source": "user-supplied venue-map screenshot; approximate position"
+  },
+  "R-02": {
+    "x": 1166.2,
+    "y": 805.9,
+    "confidence": 60,
+    "source": "user-supplied venue-map screenshot; approximate position"
+  },
+  "R-01": {
+    "x": 1166.2,
+    "y": 818.5,
+    "confidence": 60,
+    "source": "user-supplied venue-map screenshot; approximate position"
+  },
+  "R-21": {
+    "x": 1188.8,
+    "y": 639.0,
+    "confidence": 60,
+    "source": "user-supplied venue-map screenshot; approximate position"
+  },
+  "R-20": {
+    "x": 1188.8,
+    "y": 658.1,
+    "confidence": 60,
+    "source": "user-supplied venue-map screenshot; approximate position"
+  },
+  "R-19": {
+    "x": 1188.8,
+    "y": 677.7,
+    "confidence": 60,
+    "source": "user-supplied venue-map screenshot; approximate position"
+  },
+  "R-15": {
+    "x": 1188.8,
+    "y": 708.0,
+    "confidence": 60,
+    "source": "user-supplied venue-map screenshot; approximate position"
+  },
+  "R-14": {
+    "x": 1188.8,
+    "y": 720.1,
+    "confidence": 60,
+    "source": "user-supplied venue-map screenshot; approximate position"
+  },
+  "R-13": {
+    "x": 1188.8,
+    "y": 732.7,
+    "confidence": 60,
+    "source": "user-supplied venue-map screenshot; approximate position"
+  },
+  "R-12": {
+    "x": 1188.8,
+    "y": 745.3,
+    "confidence": 60,
+    "source": "user-supplied venue-map screenshot; approximate position"
+  },
+  "R-07": {
+    "x": 1188.8,
+    "y": 774.7,
+    "confidence": 60,
+    "source": "user-supplied venue-map screenshot; approximate position"
+  },
+  "R-06": {
+    "x": 1188.8,
+    "y": 799.4,
+    "confidence": 60,
+    "source": "user-supplied venue-map screenshot; approximate position"
+  }
+}
