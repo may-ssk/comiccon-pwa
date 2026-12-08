@@ -1,4 +1,4 @@
-const CACHE='tcc-map-v42';
+const CACHE='tcc-map-v43';
 const FILES=[
  './','./index.html','./styles.css','./app.js','./manifest.webmanifest',
  './assets/artist-alley-layout.jpg','./assets/artist-alley-exhibitors.jpg',
