@@ -1,9 +1,9 @@
-const CACHE='tcc-map-v46';
+const CACHE='tcc-map-v47';
 const OFFICIAL_MEDIA_CACHE='tcc-official-media-v1';
 const FILES=[
  './','./index.html','./styles.css','./app.js','./manifest.webmanifest',
  './assets/artist-alley-layout.jpg','./assets/artist-alley-exhibitors.jpg',
- './assets/aa-label-coordinates.json','./assets/general-booth-coordinates.json','./assets/booth-directory.json','./assets/artist-directory.json','./assets/artist-official-media.json','./assets/artist-directory-source.csv','./assets/venue-map.png',
+ './assets/aa-label-coordinates.json','./assets/general-booth-coordinates.json','./assets/booth-directory.json','./assets/food-directory.json','./assets/artist-directory.json','./assets/artist-official-media.json','./assets/artist-directory-source.csv','./assets/venue-map.png',
  './assets/icon-192.png','./assets/icon-512.png'
 ];
 
@@ -26,7 +26,7 @@ self.addEventListener('activate',event=>{
 self.addEventListener('fetch',event=>{
  const request=event.request;
  const url=new URL(request.url);
- const isOfficialMedia=request.method==='GET'&&url.origin==='https://tokyocomiccon.jp'&&url.pathname.includes('/wp-content/uploads/');
+ const isOfficialMedia=request.method==='GET'&&url.origin==='https://tokyocomiccon.jp'&&(url.pathname.includes('/wp-content/uploads/')||url.pathname.includes('/wp-content/themes/tokyocomicon2020/images/page/food/'));
  if(isOfficialMedia){
   event.respondWith((async()=>{
    const cache=await caches.open(OFFICIAL_MEDIA_CACHE);
