@@ -1,0 +1,18 @@
+﻿{
+  "source": "東京コミコン公式プレイヤーズジャングルページ",
+  "sourceUrl": "https://tokyocomiccon.jp/playersjungle",
+  "entries": {
+    "P-01": {"image":"https://tokyocomiccon.jp/tokyocomiccon/wp-content/themes/tokyocomicon2020/images/page/playersjungle/tcc2026_p01.png"},
+    "P-02": {"image":"https://tokyocomiccon.jp/tokyocomiccon/wp-content/themes/tokyocomicon2020/images/page/playersjungle/tcc2026_p02.png"},
+    "P-03": {"image":"https://tokyocomiccon.jp/tokyocomiccon/wp-content/themes/tokyocomicon2020/images/page/playersjungle/tcc2026_p03.png"},
+    "P-04": {"image":"https://tokyocomiccon.jp/tokyocomiccon/wp-content/themes/tokyocomicon2020/images/page/playersjungle/tcc2026_p04.png"},
+    "P-05": {"image":"https://tokyocomiccon.jp/tokyocomiccon/wp-content/themes/tokyocomicon2020/images/page/playersjungle/tcc2026_p05.png"},
+    "P-06": {"image":"https://tokyocomiccon.jp/tokyocomiccon/wp-content/themes/tokyocomicon2020/images/page/playersjungle/tcc2026_p06.png"},
+    "P-07": {"image":"https://tokyocomiccon.jp/tokyocomiccon/wp-content/themes/tokyocomicon2020/images/page/playersjungle/tcc2026_p07.png"},
+    "P-08": {"image":"https://tokyocomiccon.jp/tokyocomiccon/wp-content/themes/tokyocomicon2020/images/page/playersjungle/tcc2026_p08.jpg"},
+    "P-09": {"image":"https://tokyocomiccon.jp/tokyocomiccon/wp-content/themes/tokyocomicon2020/images/page/playersjungle/tcc2026_p09.jpg"},
+    "P-10": {"image":"https://tokyocomiccon.jp/tokyocomiccon/wp-content/themes/tokyocomicon2020/images/page/playersjungle/tcc2026_p10.png"},
+    "P-11": {"image":"https://tokyocomiccon.jp/tokyocomiccon/wp-content/themes/tokyocomicon2020/images/page/playersjungle/tcc2026_p11.jpg"},
+    "P-12": {"image":"https://tokyocomiccon.jp/tokyocomiccon/wp-content/themes/tokyocomicon2020/images/page/playersjungle/tcc2026_p12.png"}
+  }
+}

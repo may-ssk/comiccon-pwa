@@ -1,4 +1,4 @@
-﻿TOKYO COMIC CON 2026 PERSONAL MAP — PWA PROTOTYPE
+TOKYO COMIC CON 2026 PERSONAL MAP — PWA PROTOTYPE
 
 This folder contains a mobile-first personal map PWA. The current public GitHub Pages URL may still serve an older commit; push local changes to publish this update.
 
@@ -48,3 +48,9 @@ Open 編集 > データをバックアップ（JSON） to export the current dev
 
 
 Artist Alley directory update (2026-12-08): 234 named rows imported from the user-provided CSV transcribed from https://tokyocomiccon.jp/artist_alley. Two footer rows without artist names were excluded. The literal booth value “記載なし” is represented as unassigned in the app. Attendance is not present in the CSV and remains unconfirmed except the separately confirmed Sunday-only notice for だんちゃお. Existing priority marks are retained for matched artist IDs; outdated seeded entries absent from the supplied directory are removed, while user-added custom artists are retained.
+
+
+出展キャンセル更新（2026-12-10）
+- ユーザー提供情報に基づき、Daniele Di Nicuolo、Simone Di Meo、Ace Continuado、Francesco TomaselliをArtist Alley名簿から除外。ローカル保存済みデータからも除外されます。
+- AA-128にはCarola Borelliが残ります。AA-099は出展者名未登録の空表示になります。
+- 元のCSVは提供データの記録として保持し、アプリ用名簿JSONには除外履歴を記録しています。
